@@ -1,9 +1,13 @@
 # Chrome Web Store Listing — Codex 리셋 레이더 · 한국어
 
-> Last Updated: 2026-11-08 · Version: 0.2.158 · Draft, Chrome Web Store 미제출
+> Last Updated: 2026-11-08 · Version: 0.2.159 · Draft, Chrome Web Store 미제출
 > GoogleChrome/modern-web-guidance의 chromewebstore-template.md 형식에 따라 작성. 실제 설정은 manifest.json, 데이터 처리 상세는 PRIVACY.md 기준.
 
 ## Store Listing
+
+### 0.2.159 토큰 활동·공유 링크
+
+사용자가 누르면 ChatGPT 프로필 또는 GitHub 프로젝트를 새 탭으로 엽니다. 이 링크는 계정 토큰 통계를 조회하거나 저장하지 않으며, 추가 권한을 요청하지 않습니다.
 
 ### 0.2.158 팝업 오류 수정
 

@@ -28,6 +28,9 @@ html, body { width: 340px; min-width: 340px; font-size: 13px; line-height: 1.5; 
 .theme-status[data-state="error"] { position: static; width: auto; height: auto; clip-path: none; margin: 0 0 var(--space-md); font-size: 12px; color: var(--danger); }
 .icon-button { display: inline-flex; justify-content: center; gap: 6px; width: auto; height: 34px; padding: 0 var(--space-md); color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); font-size: 13px; font-weight: 600; }
 .icon-button svg, .refresh-button svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.popup-shortcuts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-sm); margin-bottom: var(--space-md); }
+.popup-shortcuts .icon-button { align-items: center; min-height: 34px; height: auto; padding-block: var(--space-xs); text-align: center; text-decoration: none; }
+.popup-shortcuts .icon-button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 .section-heading { justify-content: space-between; gap: var(--space-sm); }
 .quota-warning { flex: 1; min-width: 0; color: var(--danger); font-size: 11px; font-weight: 650; line-height: 1.3; text-align: right; overflow-wrap: anywhere; }
 h1, h2, h3 { margin: 0; font-size: 14px; font-weight: 700; line-height: 1.45; }
